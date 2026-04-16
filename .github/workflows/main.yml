@@ -1,5 +1,4 @@
 name: PRITHIVI
-
 on: 
    push:
     branches: ["hello"]
@@ -9,7 +8,7 @@ jobs:
 
    steps:
      - name: im a student
-       uses: placement vendum
+       uses: echo "placement vendum"
     
        
        
